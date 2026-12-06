@@ -1,0 +1,17 @@
+/* Orbit HUD - optional local Chakra Petch (SIL OFL 1.1, see OFL.txt). No external requests.
+   Copy the whole "fonts" folder to /config/www/orbit-hud/ and add /local/orbit-hud/fonts.css
+   as a dashboard resource of type "Stylesheet". */
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/local/orbit-hud/ChakraPetch-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/local/orbit-hud/ChakraPetch-SemiBold.ttf") format("truetype");
+}
