@@ -15,7 +15,7 @@ A futuristic heads-up-display theme for [Home Assistant](https://www.home-assist
 - Cold cyan palette with **one** warm accent used for alarms (and heating in climate cards).
 - Static background (soft radial glow + 24 px dot grid). No animated scan lines, so it is easy on tablets mounted on a wall and respects `prefers-reduced-motion`.
 - 4 px card radius, 1 px cyan border, very faint outer glow. No `backdrop-filter`, so older tablets stay smooth.
-- Text contrast of 4.5 : 1 or better and state icons of 3 : 1 or better in both modes, with one documented exception (see [Accessibility](#accessibility)).
+- Text contrast of 4.5 : 1 or better and state icons of 3 : 1 or better in both modes (see [Accessibility](#accessibility)).
 - State is never shown by colour alone: Home Assistant also writes the text state next to the icon.
 
 ## Install
@@ -53,6 +53,8 @@ Headings and big numbers look best in [Chakra Petch](https://fonts.google.com/sp
 
 The body text keeps the default Home Assistant font on purpose: forms and settings stay readable.
 
+Note: in plain Home Assistant, `ha-font-family-heading` only changes dialog and settings list headings; dashboard card titles get Chakra Petch only through UIX (or card-mod).
+
 ## Optional: corner marks, icon glow, alarm pulse
 
 The core theme uses plain Home Assistant variables only. An extra styling layer adds:
@@ -82,7 +84,7 @@ All values live in [`themes/orbit-hud.yaml`](themes/orbit-hud.yaml). Colours are
 
 Contrast was measured in a real Home Assistant 2026.12 (demo integration) at 390, 820 and 1440 px, in both modes, on the dashboard, settings, entity dialog and dashboard editor. Primary text is 15.7 : 1 (dark) and 16.9 : 1 (light); the cyan accent is 10 : 1 (dark) and 5.7 : 1 (light).
 
-Known exception: the filled "Disarmed" chip of the alarm panel card has text contrast around 3.4–3.7 : 1, because Home Assistant draws it from the *disarmed* state colour. It is large, bold UI text, but see the [issues](https://github.com/PilarJ/ha-orbit-hud-theme/issues) if you need stricter values.
+The filled "Disarmed" chip of the alarm panel card uses a dedicated colour with 5.2 : 1 (dark) and 6.2 : 1 (light) text contrast.
 
 ## Compatibility
 
