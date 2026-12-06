@@ -88,6 +88,14 @@ Known exception: the filled "Disarmed" chip of the alarm panel card has text con
 
 Tested on Home Assistant 2026.12.0. Theme `modes` (dark/light in one theme) need Home Assistant 2021.12 or newer; some variables used here (`ha-font-family-heading`, `ha-dialog-surface-background`) only affect recent versions and are ignored by older ones.
 
+## Releasing
+
+HACS offers only regular GitHub releases as versions (pre-releases are hidden), so every version is published by a tag:
+
+1. Make sure `main` contains everything you want to ship.
+2. Tag and push: `git tag v0.1.1 && git push origin v0.1.1`.
+3. The `Release` workflow creates a regular (not pre-release) GitHub release with generated notes and marks it as latest.
+
 ## Contributing
 
 Issues and pull requests are welcome. CI runs the HACS validation and `yamllint` on every push.
